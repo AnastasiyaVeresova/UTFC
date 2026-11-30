@@ -527,9 +527,13 @@ def find_merged_item_by_ie_name(merged_data, ie_name):
 
 # Логгирование
 def log(message):
-    with open(LOG_FILE, "a", encoding="utf-8") as f:
-        f.write(message + "\n")
     print(message)
+    try:
+        with open(LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(message + "\n")
+    except (PermissionError, OSError) as e:
+        print(f"[лог недоступен: {e}] запись пропущена")
+
 
 # Загрузка вариантов
 with open(VARIANTS_FILE, "r", encoding="utf-8") as f:
