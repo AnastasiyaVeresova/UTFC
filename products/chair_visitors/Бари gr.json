@@ -106,7 +106,8 @@
                 "https://cdn.utfc.ru/iblock/ae3/ae33aa105e3841583cee8741165cebcb/d46ed15abe65e8acf944997daa1923db.png",
                 "https://cdn.utfc.ru/iblock/cb6/dg0q4u612m8a8iktasl43mm0oh4vc4ha.png",
                 "https://utfc.ru/local/templates/.default/components/utfc/catalog.element/.default/images/no_photo.png",
-                "https://cdn.utfc.ru/iblock/c7b/c7b52841c2322531289a1a4bfa7b23bf/143e4fc9d088abf6e19eff95d85c1952.png"
+                "https://cdn.utfc.ru/iblock/c7b/c7b52841c2322531289a1a4bfa7b23bf/143e4fc9d088abf6e19eff95d85c1952.png",
+                "https://cdn.utfc.ru/uf/8d4/8d45b43a72963fe78c55a660ce639e71/56bc94425cdfd3583253acabef9208c7.png"
             ]
         }
     ],
@@ -314,11 +315,11 @@
         "STORE_AMOUNT_3": "",
         "CV_QUANTITY_FROM": "",
         "CV_QUANTITY_TO": "",
-        "CV_PRICE_1": 0,
+        "CV_PRICE_1": 2950,
         "CV_CURRENCY_1": "RUB",
-        "CV_PRICE_2": 0,
+        "CV_PRICE_2": 3039,
         "CV_CURRENCY_2": "RUB",
-        "CV_PRICE_3": 0,
+        "CV_PRICE_3": 2950,
         "CV_CURRENCY_3": "RUB",
         "STORE_AMOUNT_4": ""
     },
@@ -405,12 +406,12 @@
             "STORE_AMOUNT_3": 0,
             "CV_QUANTITY_FROM": "",
             "CV_QUANTITY_TO": "",
-            "CV_PRICE_1": 0,
+            "CV_PRICE_1": 2950,
             "CV_CURRENCY_1": "RUB",
-            "CV_PRICE_2": 0,
+            "CV_PRICE_2": 3039,
             "CV_CURRENCY_2": "RUB",
             "STORE_AMOUNT_4": 0,
-            "CV_PRICE_3": 0,
+            "CV_PRICE_3": 2950,
             "CV_CURRENCY_3": "RUB"
         },
         {
@@ -495,12 +496,12 @@
             "STORE_AMOUNT_3": 0,
             "CV_QUANTITY_FROM": "",
             "CV_QUANTITY_TO": "",
-            "CV_PRICE_1": 0,
+            "CV_PRICE_1": 2950,
             "CV_CURRENCY_1": "RUB",
-            "CV_PRICE_2": 0,
+            "CV_PRICE_2": 3039,
             "CV_CURRENCY_2": "RUB",
             "STORE_AMOUNT_4": 0,
-            "CV_PRICE_3": 0,
+            "CV_PRICE_3": 2950,
             "CV_CURRENCY_3": "RUB"
         },
         {
@@ -585,12 +586,12 @@
             "STORE_AMOUNT_3": 0,
             "CV_QUANTITY_FROM": "",
             "CV_QUANTITY_TO": "",
-            "CV_PRICE_1": 0,
+            "CV_PRICE_1": 2950,
             "CV_CURRENCY_1": "RUB",
-            "CV_PRICE_2": 0,
+            "CV_PRICE_2": 3039,
             "CV_CURRENCY_2": "RUB",
             "STORE_AMOUNT_4": 0,
-            "CV_PRICE_3": 0,
+            "CV_PRICE_3": 2950,
             "CV_CURRENCY_3": "RUB"
         },
         {
@@ -675,12 +676,12 @@
             "STORE_AMOUNT_3": 0,
             "CV_QUANTITY_FROM": "",
             "CV_QUANTITY_TO": "",
-            "CV_PRICE_1": 0,
+            "CV_PRICE_1": 2950,
             "CV_CURRENCY_1": "RUB",
-            "CV_PRICE_2": 0,
+            "CV_PRICE_2": 3039,
             "CV_CURRENCY_2": "RUB",
             "STORE_AMOUNT_4": 0,
-            "CV_PRICE_3": 0,
+            "CV_PRICE_3": 2950,
             "CV_CURRENCY_3": "RUB"
         },
         {
@@ -765,12 +766,12 @@
             "STORE_AMOUNT_3": 0,
             "CV_QUANTITY_FROM": "",
             "CV_QUANTITY_TO": "",
-            "CV_PRICE_1": 0,
+            "CV_PRICE_1": 2950,
             "CV_CURRENCY_1": "RUB",
-            "CV_PRICE_2": 0,
+            "CV_PRICE_2": 3039,
             "CV_CURRENCY_2": "RUB",
             "STORE_AMOUNT_4": 0,
-            "CV_PRICE_3": 0,
+            "CV_PRICE_3": 2950,
             "CV_CURRENCY_3": "RUB"
         }
     ],
@@ -781,7 +782,7 @@
     "Link_arm": "https://utfc.ru/catalog/pos_chair/bari_gr/?offers=13948",
     "minpromtorg": "Минпромторг",
     "madeinrf": "Сделано в РФ",
-    "Основание": "",
+    "Основание": "Металлические опоры стула Бари, разборный каркас, защитно-декоративное порошковое покрытие серого цвета (GR)",
     "Подлокотники": "",
     "Газлифт": "",
     "Механизм": "",
