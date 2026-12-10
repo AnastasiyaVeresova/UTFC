@@ -2085,6 +2085,11 @@ const knownProductsAllFiles = [
     "is_archive": false
   },
   {
+    "name": "Utfc онтарио сн-105 н 3d хром",
+    "category": "armchair_rukovoditel",
+    "is_archive": false
+  },
+  {
     "name": "Utfc онтарио сн-105 н пластик хром",
     "category": "armchair_rukovoditel",
     "is_archive": false
