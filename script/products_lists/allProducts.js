@@ -2095,7 +2095,12 @@ const knownProductsAllFiles = [
     "is_archive": false
   },
   {
-    "name": "Utfc онтарио ch-405 н_п",
+    "name": "Utfc онтарио ch-405 н_п 3d хром",
+    "category": "armchair_rukovoditel",
+    "is_archive": false
+  },
+  {
+    "name": "Utfc онтарио ch-405 н_п пластик хром",
     "category": "armchair_rukovoditel",
     "is_archive": false
   },
