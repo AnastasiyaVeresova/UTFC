@@ -144,11 +144,12 @@
             "armrest_width_support": {},
             "armrest_length_support": {},
             "chair_depth": {
-                "min": "560"
+                "min": "560",
+                "max": "600"
             },
             "seat_depth": {
                 "min": "430",
-                "max": ""
+                "max": "470"
             },
             "seat_depth_km": {},
             "backrest_height": {},
